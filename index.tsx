@@ -57,7 +57,7 @@ const App = () => {
 6.  **COMMENTED CODE:** Add detailed comments in the generated P5.js code to explain which part of the visualization corresponds to which part of the original code. This helps in understanding the generated sketch itself.`;
 
             const response = await ai.models.generateContent({
-                model: 'gemini-2.5-pro',
+                model: 'gemini-3.8-flash',
                 contents: userInput,
                 config: {
                     systemInstruction: systemInstruction,
